@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "ai.buykin.breathe",
+  "name": "Breathe",
+  "version": "1.0.1",
+  "api_version": "27.12.0",
+  "description": "Take a quiet minute with a visual breathing pacer, from box breathing to guided rounds.",
+  "author": "Dmitry",
+  "heap_size_kib": 128
+}

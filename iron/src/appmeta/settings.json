@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "sound": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "Session, phase and button cues. Off silences all sounds.",
+      "default": true
+    },
+    "count_beeps": {
+      "type": "boolean",
+      "label": "Count beeps",
+      "description": "Three short beeps before a rest, interval or minute ends.",
+      "default": true
+    },
+    "light_cues": {
+      "type": "boolean",
+      "label": "Light cues",
+      "description": "Status-light cues on counts, phase changes and the result.",
+      "default": true
+    },
+    "heads_up": {
+      "type": "boolean",
+      "label": "Heads-up cues",
+      "description": "A soft cue 10 s before a rest ends; AMRAP minute, halfway and last-minute marks.",
+      "default": true
+    }
+  }
+}

@@ -1,0 +1,22 @@
+Bellodoro native BUSY artwork
+
+Copyright 2024-2026 Flipper FZCO.
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+License: CC-BY-SA-4.0.txt, also https://creativecommons.org/licenses/by-sa/4.0/
+
+Source: https://github.com/busy-app/busybar-firmware
+Commit: bedea6588bcd1a15283b5b6f2f718cfe9b76ed58
+The artwork's license is specified by REUSE.toml (assets/animations/** and assets/images/**).
+
+animations/focus-panel.anim uses the unchanged pixels and timing from
+assets/animations/busy/particles_busy_41x16.zip and adds a still section.
+images/focus-fill.png is the red fill from assets/animations/busy/progress_busy_41x16.zip.
+images/focus-outline.png combines indicator_busy_41x16.png and indicator_mask_41x16.png
+from assets/images/external/busy/ so that the mask can be drawn as an alpha overlay.
+images/focus-pause-icon.png is pause_5x5.png from that same folder.
+images/focus-paused.png is adapted from assets/animations/busy/indicator_busy_72x16.zip
+as a dimmed grey field for a static status label.
+These packaged assets are also provided under CC-BY-SA-4.0.
+
+No endorsement by Flipper FZCO is implied. Bellodoro's application logic is
+separate from these credited graphical assets.

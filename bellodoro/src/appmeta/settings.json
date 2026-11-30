@@ -1,0 +1,380 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "rotation": {
+      "type": "enum",
+      "label": "Program",
+      "description": "Rotate to the next program after every run, or repeat one chosen program.",
+      "default": "rotate",
+      "options": [
+        {
+          "value": "rotate",
+          "label": "Rotate"
+        },
+        {
+          "value": "recover",
+          "label": "Recovery"
+        },
+        {
+          "value": "neck",
+          "label": "Neck & shoulders"
+        },
+        {
+          "value": "wake",
+          "label": "Wake up"
+        },
+        {
+          "value": "posture",
+          "label": "Posture"
+        },
+        {
+          "value": "desk",
+          "label": "Desk reset"
+        },
+        {
+          "value": "rotation",
+          "label": "Spine & rotation"
+        },
+        {
+          "value": "hips",
+          "label": "Hips after sitting"
+        },
+        {
+          "value": "core",
+          "label": "Core"
+        },
+        {
+          "value": "quiet",
+          "label": "Quiet office"
+        },
+        {
+          "value": "lowceil",
+          "label": "Low ceiling"
+        },
+        {
+          "value": "pull",
+          "label": "Pull"
+        },
+        {
+          "value": "press",
+          "label": "Press"
+        },
+        {
+          "value": "pushpull",
+          "label": "Push & pull"
+        },
+        {
+          "value": "flow",
+          "label": "My flow"
+        },
+        {
+          "value": "full",
+          "label": "Full body"
+        },
+        {
+          "value": "grip",
+          "label": "Grip & shoulder"
+        },
+        {
+          "value": "slow",
+          "label": "Slow strength"
+        },
+        {
+          "value": "lift",
+          "label": "Afternoon lift"
+        },
+        {
+          "value": "energy",
+          "label": "Energy"
+        },
+        {
+          "value": "strong",
+          "label": "Full body strong"
+        },
+        {
+          "value": "easy",
+          "label": "Rotate gentle"
+        },
+        {
+          "value": "all",
+          "label": "Rotate all"
+        },
+        {
+          "value": "selected",
+          "label": "Repeat chosen"
+        }
+      ]
+    },
+    "experience": {
+      "type": "enum",
+      "label": "Experience",
+      "description": "Beginner: easier versions, more rest. Advanced: one-arm and one-leg versions, less rest.",
+      "default": "intermediate",
+      "options": [
+        {
+          "value": "beginner",
+          "label": "Beginner"
+        },
+        {
+          "value": "intermediate",
+          "label": "Intermediate"
+        },
+        {
+          "value": "advanced",
+          "label": "Advanced"
+        }
+      ]
+    },
+    "intensity": {
+      "type": "enum",
+      "label": "Intensity",
+      "description": "Effort and pacing stay at your chosen level; rotation never raises it.",
+      "default": "3",
+      "options": [
+        {
+          "value": "1",
+          "label": "1 Recovery"
+        },
+        {
+          "value": "2",
+          "label": "2 Easy"
+        },
+        {
+          "value": "3",
+          "label": "3 Moderate"
+        },
+        {
+          "value": "4",
+          "label": "4 Brisk"
+        },
+        {
+          "value": "5",
+          "label": "5 Hard"
+        }
+      ]
+    },
+    "lower": {
+      "type": "enum",
+      "label": "Lower body",
+      "description": "Caps leg strength moves, not mobility: Auto one under 10 min, two from 10 min.",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Auto"
+        },
+        {
+          "value": "0",
+          "label": "None (mobility stays)"
+        },
+        {
+          "value": "1",
+          "label": "1 move"
+        },
+        {
+          "value": "2",
+          "label": "2 moves"
+        }
+      ]
+    },
+    "swings": {
+      "type": "boolean",
+      "label": "Swings",
+      "description": "Allow swings after clearing 2 m of arc, checking footing and moving fragile objects.",
+      "default": true
+    },
+    "rest": {
+      "type": "enum",
+      "label": "Rest",
+      "description": "Shorter or longer recovery between moves.",
+      "default": "normal",
+      "options": [
+        {
+          "value": "short",
+          "label": "Shorter"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "long",
+          "label": "Longer"
+        }
+      ]
+    },
+    "bell": {
+      "type": "enum",
+      "label": "Bell",
+      "description": "Heavy: fewer halos, passes and raises, and no bottoms-up, one-arm swing or figure 8.",
+      "default": "light",
+      "options": [
+        {
+          "value": "light",
+          "label": "Light"
+        },
+        {
+          "value": "heavy",
+          "label": "Heavy"
+        }
+      ]
+    },
+    "focus": {
+      "type": "enum",
+      "label": "Focus",
+      "description": "Focus time. Busy timer uses its work profile, or 25 min. The wheel can adjust it.",
+      "default": "busy",
+      "options": [
+        {
+          "value": "busy",
+          "label": "Busy timer"
+        },
+        {
+          "value": "25",
+          "label": "25 min"
+        },
+        {
+          "value": "30",
+          "label": "30 min"
+        },
+        {
+          "value": "45",
+          "label": "45 min"
+        },
+        {
+          "value": "50",
+          "label": "50 min"
+        },
+        {
+          "value": "60",
+          "label": "60 min"
+        }
+      ]
+    },
+    "break": {
+      "type": "enum",
+      "label": "Break",
+      "description": "Busy uses its break profile to the second; a manual length ignores Busy.",
+      "default": "busy",
+      "options": [
+        {
+          "value": "busy",
+          "label": "Busy timer"
+        },
+        {
+          "value": "5",
+          "label": "5 min"
+        },
+        {
+          "value": "6",
+          "label": "6 min"
+        },
+        {
+          "value": "7",
+          "label": "7 min"
+        },
+        {
+          "value": "8",
+          "label": "8 min"
+        },
+        {
+          "value": "9",
+          "label": "9 min"
+        },
+        {
+          "value": "10",
+          "label": "10 min"
+        },
+        {
+          "value": "11",
+          "label": "11 min"
+        },
+        {
+          "value": "12",
+          "label": "12 min"
+        },
+        {
+          "value": "13",
+          "label": "13 min"
+        },
+        {
+          "value": "14",
+          "label": "14 min"
+        },
+        {
+          "value": "15",
+          "label": "15 min"
+        },
+        {
+          "value": "16",
+          "label": "16 min"
+        },
+        {
+          "value": "17",
+          "label": "17 min"
+        },
+        {
+          "value": "18",
+          "label": "18 min"
+        },
+        {
+          "value": "19",
+          "label": "19 min"
+        },
+        {
+          "value": "20",
+          "label": "20 min"
+        }
+      ]
+    },
+    "long_break": {
+      "type": "boolean",
+      "label": "Long break",
+      "description": "Every 4th completed focus gets twice the movement time, up to 20 min.",
+      "default": false
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "Play phase cues and wheel clicks. Off silences all app sounds.",
+      "default": true
+    },
+    "count_beeps": {
+      "type": "boolean",
+      "label": "Count beeps",
+      "description": "Beep during preparation counts and the last 3 s of focus.",
+      "default": true
+    },
+    "rep_clicks": {
+      "type": "boolean",
+      "label": "Rep clicks",
+      "description": "Play soft rep, swing and hold cues to mark the pace.",
+      "default": true
+    },
+    "recovery_music": {
+      "type": "boolean",
+      "label": "Recovery music",
+      "description": "Play soft handpan music during workout rest and cool-down.",
+      "default": true
+    },
+    "light_cues": {
+      "type": "boolean",
+      "label": "Light cues",
+      "description": "Flash the light strip at phase changes and countdown cues.",
+      "default": true
+    },
+    "loop_sessions": {
+      "type": "boolean",
+      "label": "Loop sessions",
+      "description": "Alternate focus and movement. Breaks offer 5 s to choose; the wheel waits for confirmation.",
+      "default": true
+    },
+    "resume_focus": {
+      "type": "boolean",
+      "label": "Resume focus",
+      "description": "Offer Resume or Discard for an interrupted focus. Never restarts movement.",
+      "default": true
+    }
+  }
+}

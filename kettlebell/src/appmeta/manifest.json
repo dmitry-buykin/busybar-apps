@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "ai.buykin.kettlebell",
+  "name": "Kettlebell",
+  "version": "1.1.0",
+  "api_version": "27.12.0",
+  "description": "Turn the minutes left on a desk break into a guided workout with one kettlebell.",
+  "author": "Dmitry",
+  "heap_size_kib": 224
+}

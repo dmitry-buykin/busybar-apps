@@ -1,8 +1,10 @@
 # BUSY Bar Apps
 
-Five small apps for the BUSY Bar. Each app can be built on its own.
+Nine small apps for the BUSY Bar. Each app can be built on its own.
 
 ![Five BUSY Bar apps. Brew timer, rubber duck prompt, rocket countdown, decision reel and daily card.](preview/first-sunday.png)
+
+![Four BUSY Bar apps. Kettlebell session, focus timer, gym clock and breathing pacer.](preview/second-sunday.png)
 
 | App | What it does |
 | --- | --- |
@@ -11,10 +13,16 @@ Five small apps for the BUSY Bar. Each app can be built on its own.
 | [Ship It!](shipit/README.md) | A miniature rocket launch to celebrate finished work |
 | [Decision Wheel](wheel/README.md) | A spinning reel for small choices and games with friends |
 | [Oracle](oracle/README.md) | One card a day for a change of perspective |
+| [Kettlebell](kettlebell/README.md) | Guided one-bell sessions that fit the minutes of a desk break |
+| [Bellodoro](bellodoro/README.md) | A focus timer whose breaks are guided kettlebell sessions |
+| [Iron Fist](iron/README.md) | A gym clock for sets, rests and intervals that you can read from across the room |
+| [Breathe](breathe/README.md) | A visual breathing pacer, from box breathing to guided rounds |
+
+Kettlebell, Bellodoro, Iron Fist and Breathe each end their README with a safety note. Read it before you start.
 
 ## Build an app
 
-With Node.js 24, run these commands in the app’s folder.
+With Node.js 24, run these commands in the app's folder.
 
 ```sh
 npm ci
@@ -22,8 +30,8 @@ npm run typecheck
 npm run build
 ```
 
-The build writes an installable package to the app’s `dist/` directory.
+The build writes an installable package to the app's `dist/` directory.
 
 ## License
 
-The apps’ original work is licensed under [GPL-3.0-only](LICENSE). See [NOTICE.md](NOTICE.md) for credits.
+The apps' original work is licensed under [GPL-3.0-only](LICENSE). See [NOTICE.md](NOTICE.md) for credits.

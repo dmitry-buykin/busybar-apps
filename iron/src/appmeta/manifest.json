@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "ai.buykin.iron",
+  "name": "Iron Fist",
+  "version": "1.0.0",
+  "api_version": "27.12.0",
+  "description": "Keep your head in the workout with a gym clock for sets, rests and intervals that you can read from across the room.",
+  "author": "Dmitry",
+  "heap_size_kib": 128
+}

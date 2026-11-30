@@ -1,0 +1,44 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "sound": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "Master mute for breathing cues and the finish bowl.",
+      "default": true
+    },
+    "sounds": {
+      "type": "enum",
+      "label": "Breath style",
+      "description": "Breath follows the air (with a beat in the rounds); Tone paces with notes. Off stays silent.",
+      "default": "breath",
+      "options": [
+        {
+          "value": "breath",
+          "label": "Breath"
+        },
+        {
+          "value": "tone",
+          "label": "Tone"
+        },
+        {
+          "value": "off",
+          "label": "Off"
+        }
+      ]
+    },
+    "light": {
+      "type": "boolean",
+      "label": "Light cues",
+      "description": "Status-light cues on phase changes and the completed session.",
+      "default": true
+    },
+    "fast": {
+      "type": "boolean",
+      "label": "Fast breathing",
+      "description": "Fire and Deep programs. Off with pregnancy, epilepsy, heart or lung disease or panic attacks.",
+      "default": true
+    }
+  }
+}
