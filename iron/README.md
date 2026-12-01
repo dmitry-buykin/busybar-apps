@@ -10,7 +10,8 @@ A gym clock that counts work up and rest down. Large digits and phase colors mak
 
 - Choose from nine programs, including 5×5, supersets, EMOM, Tabata and AMRAP. Set your lifts, sets, reps, rests and warm-ups where the program supports them.
 - Mark sets or rounds with OK. Hold OK to undo the last step. Use the wheel to adjust rest in 15-second steps and Start to pause or resume.
-- Optional audio and light cues mark transitions and count down to the next effort.
+- Optional audio and light cues mark transitions and count down to the next effort. Both are on by default.
+- With light cues on, the status LED blinks when work starts, when a rest starts, when you mark an EMOM minute as done, on each of the last three seconds of a countdown, when you undo a step, and when a session ends in its summary, whether you complete it or end it early with Back. With heads-up cues on, it also blinks 10 seconds before a longer rest ends and at the halfway and last-minute marks of an AMRAP.
 - The back shows the workout plan, current progress and the session summary.
 
 ## In more detail
