@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "audio": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "Master mute for sound effects and music.",
+      "default": true
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Sound effects",
+      "description": "Short cues on view changes and replay. Pause is silent.",
+      "default": true
+    },
+    "music": {
+      "type": "boolean",
+      "label": "Music",
+      "description": "Koto music follows each print. Sounds must also be on.",
+      "default": true
+    }
+  }
+}

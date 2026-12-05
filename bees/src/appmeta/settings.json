@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "sound": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "Bees buzz as they fly, sip, rest in the comb or winter cluster, plus event cues.",
+      "default": true
+    },
+    "pace": {
+      "type": "enum",
+      "label": "Comb fills in",
+      "description": "Approximate summer fill time for three bees. Larger colonies gather and use food faster.",
+      "default": "20",
+      "options": [
+        {
+          "value": "5",
+          "label": "5 min"
+        },
+        {
+          "value": "20",
+          "label": "20 min"
+        },
+        {
+          "value": "60",
+          "label": "60 min"
+        }
+      ]
+    },
+    "year": {
+      "type": "enum",
+      "label": "Season lasts",
+      "description": "Time before the garden turns to the next season. Off keeps the season you choose with the wheel.",
+      "default": "20",
+      "options": [
+        {
+          "value": "0",
+          "label": "Off"
+        },
+        {
+          "value": "5",
+          "label": "5 min"
+        },
+        {
+          "value": "20",
+          "label": "20 min"
+        },
+        {
+          "value": "60",
+          "label": "60 min"
+        }
+      ]
+    },
+    "light_cues": {
+      "type": "boolean",
+      "label": "Light cues",
+      "description": "Brief status-light cues for important app events.",
+      "default": true
+    },
+    "auto_harvest": {
+      "type": "boolean",
+      "label": "Auto harvest",
+      "description": "Harvest a full comb after one second, then begin a new comb.",
+      "default": true
+    }
+  }
+}

@@ -1,10 +1,12 @@
 # BUSY Bar Apps
 
-Nine small apps for the BUSY Bar. Each app can be built on its own.
+Twelve small apps for the BUSY Bar. Each app can be built on its own.
 
 ![Five BUSY Bar apps. Brew timer, rubber duck prompt, rocket countdown, decision reel and daily card.](preview/first-sunday.png)
 
 ![Four BUSY Bar apps. Kettlebell session, focus timer, gym clock and breathing pacer.](preview/second-sunday.png)
+
+![Three BUSY Bar apps. Hokusai print tour, beehive garden and kelp forest.](preview/third-sunday.png)
 
 | App | What it does |
 | --- | --- |
@@ -17,6 +19,9 @@ Nine small apps for the BUSY Bar. Each app can be built on its own.
 | [Bellodoro](bellodoro/README.md) | A focus timer whose breaks are guided kettlebell sessions |
 | [Iron Fist](iron/README.md) | A gym clock for sets, rests and intervals that you can read from across the room |
 | [Breathe](breathe/README.md) | A visual breathing pacer, from box breathing to guided rounds |
+| [Fuji 36 Views](fuji/README.md) | Hokusai's Mount Fuji prints with slow camera tours and original koto music |
+| [Apiary](bees/README.md) | A seasonal garden with a working beehive |
+| [Kelp Forest Lofi](kelp/README.md) | A kelp forest window with lo-fi music made from marine sounds |
 
 Kettlebell, Bellodoro, Iron Fist and Breathe each end their README with a safety note. Read it before you start.
 

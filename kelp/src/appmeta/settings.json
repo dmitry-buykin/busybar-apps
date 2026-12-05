@@ -1,0 +1,44 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "sound": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "The sea and the radio. Hold Start mutes them; this switch Off always wins.",
+      "default": true
+    },
+    "music": {
+      "type": "boolean",
+      "label": "Music",
+      "description": "Lo-fi radio made of bubbles over the sea, a tune per scene. Off: the sea alone.",
+      "default": true
+    },
+    "auto": {
+      "type": "enum",
+      "label": "Auto shot",
+      "description": "Time between camera changes in the AUTO shot.",
+      "default": "5",
+      "options": [
+        {
+          "value": "1",
+          "label": "1 min"
+        },
+        {
+          "value": "5",
+          "label": "5 min"
+        },
+        {
+          "value": "10",
+          "label": "10 min"
+        }
+      ]
+    },
+    "light_cues": {
+      "type": "boolean",
+      "label": "Light cues",
+      "description": "Brief status-light cues for important app events.",
+      "default": true
+    }
+  }
+}

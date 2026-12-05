@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "ai.buykin.fuji",
+  "name": "Fuji 36 Views",
+  "version": "1.0.0",
+  "api_version": "27.12.0",
+  "description": "Wind down with Hokusai's Mount Fuji prints, slow camera tours and original koto music.",
+  "author": "Dmitry",
+  "heap_size_kib": 128
+}

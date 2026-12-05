@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "ai.buykin.kelp",
+  "name": "Kelp Forest Lofi",
+  "version": "1.9.7",
+  "api_version": "27.12.0",
+  "description": "What would lo-fi sound like if fish could conduct it? An animated kelp forest with a marine soundtrack.",
+  "author": "Dmitry",
+  "heap_size_kib": 160
+}
